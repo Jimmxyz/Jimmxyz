@@ -2,12 +2,6 @@
 
 ###
 
-  ![Language Stats](stats/horizontal_bar_by_lines.png)
-
-###### *Notes : The number of lines are overestimated but the percentage are right
-
-###
-
 ###
 
 ### 
